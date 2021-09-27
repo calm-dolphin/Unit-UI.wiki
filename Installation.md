@@ -16,6 +16,3 @@
   - `Unit.keyboard(key)` in the `keyboard(key)` function
 - Note that only the global functions `setup()` and `draw()` are included by default in the default Codea template. You will need to add in the rest yourself.
 - If any global functions are missing the corresponding Unit function, Unit will not be able to receive data from that global function. For example, if you are missing the `Unit.touched(touch)` function, Unit will not be able to respond to touch input.
-
-# How do I use it?
-- See the "Getting Started" tab on the sidebar.
